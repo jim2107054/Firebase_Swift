@@ -1,4 +1,4 @@
-# Note Taking App — Firebase Task
+# Note Taking App  
 
 **Student Roll Number:** 2107054  
 **Platform:** iOS (SwiftUI)  
